@@ -13,5 +13,10 @@ Stream Hashtags:
 
 2. Rate Breakfast Proposals
 
+Perhaps the two big ideas from round 1 are:
+
+a) Ham&Eggs
+
+b) FrenchToast
 
 3. Announce Crowd-Chosen Breakfast
