@@ -3,7 +3,8 @@ Dazza will be creating streams to test and listing them here...
 
 1. Propose Breakfast
 
-<iframe frameBorder="0" height="400" src="http://pro.tweetping.net/stream/503"></iframe>
+http://pro.tweetping.net/stream/503
+<  iframe frameBorder="0" height="400" src="http://pro.tweetping.net/stream/503"></iframe  >
 
 2. Rate Breakfast Proposals
 
