@@ -1,7 +1,7 @@
 Dazza will be creating streams to test and listing them here... 
 
 
-1. Propose Breakfast
+1  Propose Breakfast
 
 Stream URL: 
 http://pro.tweetping.net/stream/503
@@ -11,7 +11,7 @@ Stream Hashtags:
 
 "breakie"
 
-2. Rate Breakfast Proposals
+2  Rate Breakfast Proposals
 
 Perhaps the two big ideas from round 1 are:
 
@@ -19,4 +19,4 @@ a) Ham&Eggs
 
 b) FrenchToast
 
-3. Announce Crowd-Chosen Breakfast
+3  Announce Crowd-Chosen Breakfast
